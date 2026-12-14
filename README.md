@@ -6,9 +6,10 @@ Repositório do projeto da disciplina de Engenharia de Software, contendo a prop
 
 ## Links do Projeto
 
-* **Repositório GitHub:** https://github.com/seu-usuario/estoque-farmacia-es
-* **Página do Projeto (GitHub Pages):** https://seu-usuario.github.io/estoque-farmacia-es/
-* **Planilha de Partes Interessadas e Histórias do Usuário:** [EEL - Histórias do Usuário - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1uUE66sj2eQmziT2N1bnhJTa38Tj7znhM2Af1VJexwDQ/edit)
+* **Repositório GitHub:** https://github.com/BurenoAlaBarda/Projeto-de-EEL
+* **Página do Projeto (GitHub Pages):** https://burenoalabarda.github.io/Projeto-de-EEL/
+* **Planilha de Partes Interessadas e Histórias do Usuário:** [EEL - Histórias do Usuário - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1uUE66sj2eQmziT2N1bnhJTa38Tj7znhM2Af1VJexwDQ/edit?usp=sharing)
+* **Planilha de Partes Interessadas e Histórias do Usuário:** [Trabalho EEL - Partes Interessadas - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1RhQdKthz9jFh3VWLYBJOSd6CiFFX-BEAe5cSA0YClsU/edit?usp=sharing)
 
 ---
 
