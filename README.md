@@ -13,9 +13,10 @@ Trabalho de Engenharia de Software
 * **Desejos das Partes Interessadas:** [Desejos das Partes Interessadas](https://github.com/BurenoAlaBarda/Projeto-de-EEL/blob/main/Desejos)
 * **Planilha de Histórias do Usuário:** [Trabalho EEL - Histórias do Usuário - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1uUE66sj2eQmziT2N1bnhJTa38Tj7znhM2Af1VJexwDQ/edit?usp=sharing)
 * **Gestão de Projeto:** [Trabalho EEL - Gestão de Projeto](https://docs.google.com/document/d/15cSqEWMVdH-yhi5NMGZhRJ-lile185-0qccFzM52mwg/edit?usp=sharing)
+
 ---
 
-## 1. Proposta Inicial Informal
+## 1. Proposta Inicial
 
 Atualmente, o controle de estoque da farmácia é manual e desconectado do atendimento no balcão. Quando um remédio acaba na prateleira, o atendente precisa ir conferir a reserva no depósito e anotar a reposição em um caderno apenas no fim do expediente. Essa falta de integração faz com que medicamentos fiquem em falta sem aviso, provoca erros nos pedidos semanais de compra, gera perdas com produtos vencidos esquecidos no fundo das gôndolas e faz o cliente sair sem o remédio.
 
