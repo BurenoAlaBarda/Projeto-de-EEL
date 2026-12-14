@@ -1,0 +1,24 @@
+Análise de Partes Interessadas e Requisitos
+
+1. Desejos das Partes Interessadas da Farmácia:
+
+1: Facilidade no controle de entrada, saída e reposição de remédios. (Estoquista e Repositor)
+2: Agilidade no processo de venda e consulta de medicamentos disponíveis. (Cliente e Farmacêutico)
+3: Visibilidade financeira (lucros e custos) através de relatórios. (Proprietário)
+4: Sistema de segurança da informação e controle de perdas do estoque. (CRF, Ladrão e Hacker)
+5: Organização e controle total do estoque de remédios e funcionários. (Gerente)
+
+2. Classificação MoSCoW (Todos os Usuários)
+
+Aqui aplicamos a priorização para todos os usuários mapeados na matriz:
+
+| Usuário | Desejo/Necessidade | Classificação MoSCoW |
+| :--- | :--- | :--- |
+| **Cliente** | Comprar remédio com rapidez | **Must Have** |
+| **Estoquista** | Administrar saída e entrada de remédios | **Must Have** |
+| **Farmacêutico** | Vender remédio e registrar saída | **Must Have** |
+| **Proprietário** | Obter lucro (Relatórios) | **Should Have** |
+| **Gerente** | Gerenciar estoque e funcionários | **Must Have** |
+| **CRF** | Fiscalizar farmácia e garantir conformidade legal | **Must Have** |
+| **Ladrão/Hacker** | (Sistema deve impedir) Roubar produtos/dados | **Must Have** (Segurança) |
+| **Repositor** | Reabastecer prateleiras da farmácia | **Could Have** |
