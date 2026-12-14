@@ -12,7 +12,7 @@ Trabalho de Engenharia de Software
 * **Planilha de Partes Interessadas:** [Trabalho EEL - Partes Interessadas - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1RhQdKthz9jFh3VWLYBJOSd6CiFFX-BEAe5cSA0YClsU/edit?usp=sharing)
 * **Desejos das Partes Interessadas:** [Desejos das Partes Interessadas](https://github.com/BurenoAlaBarda/Projeto-de-EEL/blob/main/Desejos)
 * **Planilha de Histórias do Usuário:** [Trabalho EEL - Histórias do Usuário - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1uUE66sj2eQmziT2N1bnhJTa38Tj7znhM2Af1VJexwDQ/edit?usp=sharing)
-
+* **Gestão de Projeto:** [Trabalho EEL - Gestão de Projeto](https://docs.google.com/document/d/15cSqEWMVdH-yhi5NMGZhRJ-lile185-0qccFzM52mwg/edit?usp=sharing)
 ---
 
 ## 1. Proposta Inicial Informal
