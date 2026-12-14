@@ -6,11 +6,11 @@ Trabalho de Engenharia de Software
 
 ## Links do Projeto
 
-* **Repositório GitHub:** https://github.com/BurenoAlaBarda/Projeto-de-EEL
-* **Página do Projeto (GitHub Pages):** https://burenoalabarda.github.io/Projeto-de-EEL/
+* **Repositório GitHub:** [Repositório GitHub](https://github.com/BurenoAlaBarda/Projeto-de-EEL)
+* **Página do Projeto:** [Página do Projeto](https://burenoalabarda.github.io/Projeto-de-EEL/)
 * **Descrição do Projeto:** [EEL - Descrição do Processo de Reposição de Estoque na Farmácia](https://docs.google.com/document/d/1_jIHETLMZIpLU_suHs5DenkBRb_nNBHsfkIXlIzGgzo/edit?usp=sharing)
 * **Planilha de Partes Interessadas:** [Trabalho EEL - Partes Interessadas - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1RhQdKthz9jFh3VWLYBJOSd6CiFFX-BEAe5cSA0YClsU/edit?usp=sharing)
-* **Desejos das Partes Interessadas:** https://github.com/BurenoAlaBarda/Projeto-de-EEL/blob/main/Desejos
+* **Desejos das Partes Interessadas:** [Desejos das Partes Interessadas](https://github.com/BurenoAlaBarda/Projeto-de-EEL/blob/main/Desejos)
 * **Planilha de Histórias do Usuário:** [Trabalho EEL - Histórias do Usuário - Estoque da Farmácia](https://docs.google.com/spreadsheets/d/1uUE66sj2eQmziT2N1bnhJTa38Tj7znhM2Af1VJexwDQ/edit?usp=sharing)
 
 ---
